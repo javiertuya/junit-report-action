@@ -10,7 +10,7 @@
     "node": ">=24"
   },
   "dependencies": {
-    "glob" : "14.0.7"
+    "glob" : "15.0.14"
   },
   "devDependencies": {
     "mocha": "12.0.3"
